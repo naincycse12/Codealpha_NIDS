@@ -1,0 +1,5 @@
+{
+    "suspicious_ports": [23, 445, 3389],
+    "max_attempts": 5,
+    "monitoring": true
+}
