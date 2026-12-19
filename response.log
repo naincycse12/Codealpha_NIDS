@@ -1,0 +1,7 @@
+NIDS RESPONSE LOG
+=================
+
+Event flagged for investigation: Suspicious port activity: 23
+Event flagged for investigation: Multiple failed attempts detected
+
+These are sample response records from simulated NIDS testing.
