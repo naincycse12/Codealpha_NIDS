@@ -1,0 +1,7 @@
+NIDS SECURITY ALERT LOG
+=======================
+
+ALERT: Suspicious port activity: 23
+ALERT: Multiple failed attempts detected
+
+These are sample records from simulated NIDS testing.
